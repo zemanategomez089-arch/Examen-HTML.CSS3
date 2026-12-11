@@ -76,7 +76,7 @@ td {
 }
 
 tr:nth-child(even) {
-    background-color: #dceeff;
+    background-color: #cccccc;
 }
 
 tr:hover {
