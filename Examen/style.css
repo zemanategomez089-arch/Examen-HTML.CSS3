@@ -22,6 +22,7 @@ nav a {
     color: white;
     text-decoration: none;
     margin: 10px;
+    font-size: 16px;
 }
 
 main {
@@ -39,8 +40,12 @@ h2 {
     color: #123c69;
 }
 
-a {
-    color: #123c69;
+section a {
+    background-color: #123c69;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
 }
 
 iframe {
