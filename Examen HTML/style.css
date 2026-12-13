@@ -50,3 +50,43 @@ section a {
 iframe {
     max-width: 100%;
 }
+
+
+/* Estilos de servicios */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #123c69;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #cccccc;
+}
+
+tr:hover {
+    background-color: #eeeeee;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #123c69;
+}
