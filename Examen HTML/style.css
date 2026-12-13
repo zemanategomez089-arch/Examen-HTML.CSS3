@@ -136,3 +136,22 @@ h2 {
     background-color: #245b91;
 }
 
+/* estilos de nosotros */
+main section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+}
+
+main section h2 {
+    color: #123c69;
+    text-align: center;
+}
+
+main section p {
+    font-size: 16px;
+    text-align: center;
+    line-height: 1.6;
+}
